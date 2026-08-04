@@ -1,6 +1,6 @@
 <!-- github-profile-readme -->
 <p align="center">
-  <img src="assets/gojo-limitless.gif" width="100%" alt="Satoru Gojo activating Limitless" />
+  <img src="assets/gojo-manga.gif" width="72%" alt="Animated manga-style Satoru Gojo" />
 </p>
 
 <h1 align="center">Magzhan Amandykov</h1>
