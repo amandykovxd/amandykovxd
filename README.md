@@ -6,8 +6,8 @@
 <h1 align="center">Magzhan Amandykov</h1>
 
 <p align="center">
-  <strong>Cybersecurity · Systems Engineering · Product Analytics</strong><br />
-  Building security telemetry, low-level Windows tooling, and data-informed products.
+  <strong>Software Engineering · Systems Programming · Cybersecurity</strong><br />
+  Building applications, integrations, low-level tooling, and security telemetry.
 </p>
 
 <p align="center">
@@ -18,21 +18,22 @@
 
 ---
 
-### Systems, products, and delivery
+### Software engineering and delivery
 
-I am a business systems analyst with a cybersecurity background. I work across
-the full path from an unclear business problem to a tested technical solution.
+I am a software engineer with a cybersecurity background. I build applications,
+system components, integrations, and developer tooling from technical design
+through testing and production delivery.
 
-- **Business and systems analysis:** requirements discovery, process modeling,
-  technical specifications, acceptance criteria, and stakeholder alignment.
-- **Product and data analysis:** operational metrics, database-backed analysis,
-  workflow improvement, and evidence-based prioritization.
-- **Software delivery:** application development, integration design,
-  documentation, release coordination, and cross-functional execution.
-- **Quality engineering:** test design, functional and integration testing,
-  defect analysis, and CI-based validation.
-- **Information security:** threat analysis, secure design, telemetry, and
-  practical risk assessment across applications and infrastructure.
+- **Application engineering:** backend services, APIs, integrations, database
+  design, and maintainable application architecture.
+- **Systems programming:** C, WinAPI, WDK, process internals, memory inspection,
+  and cross-platform system utilities.
+- **Data and automation:** SQL-backed workflows, telemetry processing, Python
+  automation, operational metrics, and engineering diagnostics.
+- **Quality engineering:** unit and integration tests, static analysis, CI/CD,
+  release validation, and systematic defect investigation.
+- **Security engineering:** secure design, threat modeling, integrity controls,
+  tamper-evident telemetry, and practical application security.
 
 Currently working with **NT Chat** in Astana. BSc in cybersecurity from
 **Astana IT University** (2022–2025).
