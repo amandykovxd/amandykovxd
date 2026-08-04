@@ -16,6 +16,10 @@
   <img src="https://img.shields.io/badge/Astana-Kazakhstan-5F6CFF?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Astana, Kazakhstan" />
 </p>
 
+<p align="center">
+  <img src="assets/security-telemetry.svg" width="100%" alt="Animated Ring 0 to Ring 3 security telemetry pipeline" />
+</p>
+
 ---
 
 ### Engineering with evidence
