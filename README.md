@@ -1,6 +1,6 @@
 <!-- github-profile-readme -->
 <p align="center">
-  <img src="assets/profile-banner.png" width="100%" alt="Kernel-to-cloud security telemetry pipeline" />
+  <img src="assets/gojo-limitless.gif" width="100%" alt="Satoru Gojo activating Limitless" />
 </p>
 
 <h1 align="center">Magzhan Amandykov</h1>
@@ -16,25 +16,26 @@
   <img src="https://img.shields.io/badge/Astana-Kazakhstan-5F6CFF?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Astana, Kazakhstan" />
 </p>
 
-<p align="center">
-  <img src="assets/security-telemetry.svg" width="100%" alt="Animated Ring 0 to Ring 3 security telemetry pipeline" />
-</p>
-
 ---
 
-### Engineering with evidence
+### Systems, products, and delivery
 
-I work where security, systems, and product decisions meet. My focus is turning
-low-level behavior into telemetry that engineers can verify, operate, and use
-for better decisions.
+I am a business systems analyst with a cybersecurity background. I work across
+the full path from an unclear business problem to a tested technical solution.
 
-- Building Windows Ring 0/3 security telemetry with documented trust boundaries.
-- Working across business and systems analysis, information security, software
-  testing, databases, and application development.
-- Exploring real-time anomaly detection, incident telemetry, and defensive
-  analysis of adversarial techniques.
-- Currently working with **NT Chat** and based in **Astana, Kazakhstan**.
-- BSc background in cybersecurity at **Astana IT University**, 2022–2025.
+- **Business and systems analysis:** requirements discovery, process modeling,
+  technical specifications, acceptance criteria, and stakeholder alignment.
+- **Product and data analysis:** operational metrics, database-backed analysis,
+  workflow improvement, and evidence-based prioritization.
+- **Software delivery:** application development, integration design,
+  documentation, release coordination, and cross-functional execution.
+- **Quality engineering:** test design, functional and integration testing,
+  defect analysis, and CI-based validation.
+- **Information security:** threat analysis, secure design, telemetry, and
+  practical risk assessment across applications and infrastructure.
+
+Currently working with **NT Chat** in Astana. BSc in cybersecurity from
+**Astana IT University** (2022–2025).
 
 ### Featured engineering
 
