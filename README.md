@@ -54,19 +54,71 @@ correlation.
 
 ### Technical focus
 
+**Languages**
+
 <p>
   <img src="https://img.shields.io/badge/C-111827?style=flat-square&logo=c&logoColor=25D9FF" alt="C" />
+  <img src="https://img.shields.io/badge/PHP-111827?style=flat-square&logo=php&logoColor=25D9FF" alt="PHP" />
+  <img src="https://img.shields.io/badge/Java-111827?style=flat-square&logo=openjdk&logoColor=25D9FF" alt="Java" />
   <img src="https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=25D9FF" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=25D9FF" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript&logoColor=25D9FF" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Swift-111827?style=flat-square&logo=swift&logoColor=25D9FF" alt="Swift" />
   <img src="https://img.shields.io/badge/PowerShell-111827?style=flat-square&logo=powershell&logoColor=25D9FF" alt="PowerShell" />
-  <img src="https://img.shields.io/badge/CMake-111827?style=flat-square&logo=cmake&logoColor=25D9FF" alt="CMake" />
-  <img src="https://img.shields.io/badge/Windows_Internals-111827?style=flat-square&logo=windows11&logoColor=25D9FF" alt="Windows Internals" />
-  <img src="https://img.shields.io/badge/Linux-111827?style=flat-square&logo=linux&logoColor=25D9FF" alt="Linux" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-111827?style=flat-square&logo=githubactions&logoColor=25D9FF" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/SQLite-111827?style=flat-square&logo=sqlite&logoColor=25D9FF" alt="SQLite" />
+  <img src="https://img.shields.io/badge/SQL-111827?style=flat-square&logo=databricks&logoColor=25D9FF" alt="SQL" />
+  <img src="https://img.shields.io/badge/Bash-111827?style=flat-square&logo=gnubash&logoColor=25D9FF" alt="Bash" />
 </p>
 
-`Windows internals` · `WDK / WinAPI` · `security telemetry` · `threat modeling`
-· `static analysis` · `CI/CD` · `systems analysis` · `anomaly detection`
+**Backend, web, and mobile**
+
+<p>
+  <img src="https://img.shields.io/badge/Laravel-111827?style=flat-square&logo=laravel&logoColor=25D9FF" alt="Laravel" />
+  <img src="https://img.shields.io/badge/Spring-111827?style=flat-square&logo=spring&logoColor=25D9FF" alt="Spring" />
+  <img src="https://img.shields.io/badge/Spring_Boot-111827?style=flat-square&logo=springboot&logoColor=25D9FF" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/NestJS-111827?style=flat-square&logo=nestjs&logoColor=25D9FF" alt="NestJS" />
+  <img src="https://img.shields.io/badge/Fastify-111827?style=flat-square&logo=fastify&logoColor=25D9FF" alt="Fastify" />
+  <img src="https://img.shields.io/badge/FastAPI-111827?style=flat-square&logo=fastapi&logoColor=25D9FF" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/React-111827?style=flat-square&logo=react&logoColor=25D9FF" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs&logoColor=25D9FF" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Vue.js-111827?style=flat-square&logo=vuedotjs&logoColor=25D9FF" alt="Vue.js" />
+  <img src="https://img.shields.io/badge/Nuxt-111827?style=flat-square&logo=nuxt&logoColor=25D9FF" alt="Nuxt" />
+  <img src="https://img.shields.io/badge/React_Native-111827?style=flat-square&logo=react&logoColor=25D9FF" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo-111827?style=flat-square&logo=expo&logoColor=25D9FF" alt="Expo" />
+  <img src="https://img.shields.io/badge/Electron-111827?style=flat-square&logo=electron&logoColor=25D9FF" alt="Electron" />
+</p>
+
+**Data and infrastructure**
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=25D9FF" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-111827?style=flat-square&logo=mysql&logoColor=25D9FF" alt="MySQL" />
+  <img src="https://img.shields.io/badge/CMake-111827?style=flat-square&logo=cmake&logoColor=25D9FF" alt="CMake" />
+  <img src="https://img.shields.io/badge/SQLite-111827?style=flat-square&logo=sqlite&logoColor=25D9FF" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Redis-111827?style=flat-square&logo=redis&logoColor=25D9FF" alt="Redis" />
+  <img src="https://img.shields.io/badge/Prisma-111827?style=flat-square&logo=prisma&logoColor=25D9FF" alt="Prisma" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-111827?style=flat-square&logo=sqlalchemy&logoColor=25D9FF" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker&logoColor=25D9FF" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-111827?style=flat-square&logo=githubactions&logoColor=25D9FF" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Linux-111827?style=flat-square&logo=linux&logoColor=25D9FF" alt="Linux" />
+</p>
+
+**Automated testing**
+
+<p>
+  <img src="https://img.shields.io/badge/PHPUnit-111827?style=flat-square&logo=php&logoColor=25D9FF" alt="PHPUnit" />
+  <img src="https://img.shields.io/badge/JUnit-111827?style=flat-square&logo=junit5&logoColor=25D9FF" alt="JUnit" />
+  <img src="https://img.shields.io/badge/Jest-111827?style=flat-square&logo=jest&logoColor=25D9FF" alt="Jest" />
+  <img src="https://img.shields.io/badge/Playwright-111827?style=flat-square&logo=playwright&logoColor=25D9FF" alt="Playwright" />
+  <img src="https://img.shields.io/badge/Vitest-111827?style=flat-square&logo=vitest&logoColor=25D9FF" alt="Vitest" />
+  <img src="https://img.shields.io/badge/Pytest-111827?style=flat-square&logo=pytest&logoColor=25D9FF" alt="Pytest" />
+</p>
+
+**Systems, security, and ML:** `Windows internals` · `WDK / WinAPI`
+· `security telemetry` · `threat modeling` · `static analysis` · `CI/CD`
+· `PyTorch` · `TensorFlow.js` · `ONNX` · `OpenCV` · `MediaPipe`
+
+**Additional engineering:** `Vite` · `Tailwind CSS` · `Capacitor` · `WebSockets`
+· `WebRTC` · `GraphQL` · `MinIO` · `Alembic` · `REST APIs`
 
 ### Contact
 
