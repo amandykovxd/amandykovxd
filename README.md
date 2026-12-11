@@ -19,7 +19,7 @@ I build security software that has to be correct under an adversary: a Windows
 kernel driver and collectors for process-integrity telemetry, logs that make
 tampering detectable, and the tooling around them: fuzzing, signed releases,
 and integrations for game engines. BSc in Cybersecurity, Astana IT University
-(2022–2025). Software engineer at **NT Chat**.
+(2022–2025).
 
 ### Anticheat Telemetry
 
