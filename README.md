@@ -48,13 +48,27 @@ telemetry-first anti-cheat for Windows games.
   and pull requests from outside contributors.
 
 <!-- PROJECTS:START -->
+### Game security libraries
+
+| Project | What it does |
+|---|---|
+| [**movecheck**](https://github.com/amandykovxd/movecheck) [![CI](https://github.com/amandykovxd/movecheck/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/amandykovxd/movecheck/actions/workflows/ci.yml) | Server-side checks for multiplayer games: speedhack (clock drift), movement and fire-rate validation. Plain C99, no allocations, deterministic across platforms, fuzzed. |
+| [**memward**](https://github.com/amandykovxd/memward) [![CI](https://github.com/amandykovxd/memward/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/amandykovxd/memward/actions/workflows/ci.yml) | Client-side anti-tamper for Unity: masked values that detect memory edits, HMAC-signed saves with rollback detection, a speedhack monitor. C#, UPM package. |
+
+### Security and data tooling
+
+| Project | What it does |
+|---|---|
+| [**sigmaduck**](https://github.com/amandykovxd/sigmaduck) [![CI](https://github.com/amandykovxd/sigmaduck/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/amandykovxd/sigmaduck/actions/workflows/ci.yml) | Compiles Sigma detection rules to DuckDB SQL and hunts over JSONL/Parquet. 99.3% of SigmaHQ rules compile, and all 474 rules with official samples match them. Python. |
+| [**tlog-rs**](https://github.com/amandykovxd/tlog-rs) [![CI](https://github.com/amandykovxd/tlog-rs/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/amandykovxd/tlog-rs/actions/workflows/ci.yml) | Append-only Merkle transparency log: RFC 6962/9162 proofs, C2SP signed checkpoints, crash-safe storage. Proofs are byte-identical to the transparency-dev reference vectors. Rust. |
 <!-- PROJECTS:END -->
 
 ### Toolbox
 
-**Systems:** C11 · C++ · Windows internals (WDK, WinAPI) · CMake · Linux/macOS process APIs<br />
+**Systems:** Windows internals (WDK, WinAPI) · CMake · Linux/macOS process APIs<br />
 **Security:** threat modeling · fuzzing (libFuzzer, ClusterFuzzLite) · sanitizers · CodeQL · Sigstore/SLSA · Ed25519 · secure log design<br />
-**Backend & data:** Python · SQL (PostgreSQL, SQLite) · Docker · GitHub Actions<br />
+**Languages:** C · C++ · Rust · C# · Python · SQL<br />
+**Data:** DuckDB · Parquet · PostgreSQL · SQLite · Docker · GitHub Actions<br />
 **Product work:** TypeScript · PHP · production web and mobile apps
 
 <p align="center"><sub>Open to work on game security, detection engineering, and systems-level tooling.</sub></p>
