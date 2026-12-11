@@ -50,12 +50,6 @@ telemetry-first anti-cheat for Windows games.
 <!-- PROJECTS:START -->
 <!-- PROJECTS:END -->
 
-### Open source contributions
-
-- **osquery:** [Mask secret flag values in `osquery_flags`](https://github.com/osquery/osquery/pull/9390).
-  The `osquery_flags` table returned AWS credentials in plaintext. This PR adds
-  a secret marker for flags and updates the AWS logging docs.
-
 ### Toolbox
 
 **Systems:** C11 · C++ · Windows internals (WDK, WinAPI) · CMake · Linux/macOS process APIs<br />
