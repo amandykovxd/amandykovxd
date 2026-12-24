@@ -22,9 +22,12 @@ audit and 1.0 come next, then Ethereum and multisig.
   zero runtime dependencies.
 - **Bitcoin:** BIP-32/39/84, descriptors, PSBT review that re-derives change from
   its own keys; signs end to end against Bitcoin Core on regtest.
-- **Assurance:** 3,379 official vectors, all 3,280 Wycheproof cases, differential
-  tests and 117M fuzz executions against libsecp256k1, RustCrypto and
-  rust-bitcoin; dudect timing checks; verification reports in PDF.
+- **Vault and transport:** PIN-locked storage for the seed and bank details
+  (Argon2id, XChaCha20-Poly1305); BC-UR with fountain codes and its own QR
+  encoder for the air gap.
+- **Assurance:** 5,358 known-answer vectors, all 3,280 Wycheproof cases,
+  property tests and 231M fuzz executions, differential against libsecp256k1,
+  RustCrypto and rust-bitcoin; dudect timing checks; verification reports in PDF.
 - **Transparency:** [tlog-rs](https://github.com/qoima-wallet/tlog-rs), in the
   same organization, is the log that signed firmware releases will go into.
 
