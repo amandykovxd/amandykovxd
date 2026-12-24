@@ -6,7 +6,7 @@
 <h1 align="center">Magzhan Amandykov</h1>
 
 <p align="center">
-  Windows internals · game security · tamper-evident logs · detection engineering<br />
+  Windows internals · game security · applied cryptography · tamper-evident logs · detection engineering<br />
   Astana, Kazakhstan
 </p>
 
@@ -39,6 +39,21 @@ anti-cheat for Windows games.
   [write-up](https://amandykovxd.github.io/anticheat/posts/2026-12-08-three-receiver-vulnerabilities.html).
 - **Engines:** drop-in packages for Unreal Engine 5, Unity and Godot 4.
 
+### qoima
+
+[**qoima-wallet/qoima**](https://github.com/qoima-wallet/qoima): air-gapped Bitcoin
+signer and encrypted vault for an RP2350 board. Pre-release.
+
+[![CI](https://github.com/qoima-wallet/qoima/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/qoima-wallet/qoima/actions/workflows/ci.yml)
+
+- **Own cryptography:** SHA-2, RIPEMD-160, BLAKE2b, Argon2id, ChaCha20-Poly1305,
+  secp256k1 and RFC 6979 ECDSA from the specs; `no_std`, zero runtime dependencies.
+- **Bitcoin:** BIP-32/39/84, descriptors, PSBT review that re-derives change from
+  its own keys; signs end to end against Bitcoin Core on regtest.
+- **Assurance:** 3,379 official vectors, all 3,280 Wycheproof cases, differential
+  tests and 117M fuzz executions against libsecp256k1, RustCrypto and
+  rust-bitcoin; dudect timing checks.
+
 <!-- PROJECTS:START -->
 ### Game security libraries
 
@@ -52,12 +67,12 @@ anti-cheat for Windows games.
 | Project | What it does |
 |---|---|
 | [**sigmaduck**](https://github.com/amandykovxd/sigmaduck) [![CI](https://github.com/amandykovxd/sigmaduck/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/amandykovxd/sigmaduck/actions/workflows/ci.yml) | Sigma rules → DuckDB SQL, hunting over JSONL/Parquet. 99.3% of SigmaHQ compiles, including `count() by … > N` aggregations; every rule with official samples matches them. Python. |
-| [**tlog-rs**](https://github.com/amandykovxd/tlog-rs) [![CI](https://github.com/amandykovxd/tlog-rs/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/amandykovxd/tlog-rs/actions/workflows/ci.yml) | Append-only Merkle transparency log: RFC 6962/9162 proofs byte-identical to the transparency-dev vectors, C2SP signed checkpoints, witness cosignatures with quorum policies, crash-safe storage. Rust. |
+| [**tlog-rs**](https://github.com/qoima-wallet/tlog-rs) [![CI](https://github.com/qoima-wallet/tlog-rs/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/qoima-wallet/tlog-rs/actions/workflows/ci.yml) | Append-only Merkle transparency log: RFC 6962/9162 proofs byte-identical to the transparency-dev vectors, C2SP signed checkpoints, witness cosignatures with quorum policies, crash-safe storage. Rust. |
 <!-- PROJECTS:END -->
 
 ### Toolbox
 
-**Systems:** WDK · WinAPI · Authenticode · CMake · Linux/macOS process APIs<br />
-**Security:** threat modeling · libFuzzer/ClusterFuzzLite · sanitizers · CodeQL · Sigstore/SLSA · Ed25519 · Merkle trees<br />
+**Systems:** WDK · WinAPI · Authenticode · CMake · Linux/macOS process APIs · RP2350 (`no_std` Rust)<br />
+**Security:** threat modeling · libFuzzer/ClusterFuzzLite · sanitizers · CodeQL · Sigstore/SLSA · Ed25519 · secp256k1 · Argon2id · Merkle trees<br />
 **Languages:** C · C++ · Rust · C# · Python · SQL<br />
 **Data:** DuckDB · Parquet · SQLite · PostgreSQL
