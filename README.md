@@ -6,6 +6,9 @@ Windows internals, tamper-evident logs, detection engineering.
 
 <a href="https://t.me/Amandykovxd"><img src="assets/telegram.svg" alt="Telegram: @Amandykovxd" /></a>
 
+<!-- New Year card, up for the holidays only -->
+<p align="center"><img src="assets/newyear.svg" width="100%" alt="New Year card: a black-and-white pixel cat batting a gold bauble under a garland, a countdown to 2027, this year's contributions and public projects" /></p>
+
 ## qoima
 
 <a href="https://github.com/qoima-wallet/qoima"><img src="assets/qoima-banner.svg" width="100%" alt="qoima: air-gapped Bitcoin signer and encrypted vault" /></a>

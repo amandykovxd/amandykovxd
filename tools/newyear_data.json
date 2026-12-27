@@ -1,0 +1,38 @@
+{
+  "contributions": 4546,
+  "projects": [
+    {
+      "commits": 26,
+      "name": "qoima"
+    },
+    {
+      "commits": 102,
+      "name": "anticheat"
+    },
+    {
+      "commits": 83,
+      "name": "sigmaduck"
+    },
+    {
+      "commits": 66,
+      "name": "memward"
+    },
+    {
+      "commits": 55,
+      "name": "movecheck"
+    },
+    {
+      "commits": 51,
+      "name": "tlog-rs"
+    },
+    {
+      "commits": 15,
+      "name": "equity_trainer"
+    },
+    {
+      "commits": 3,
+      "name": "chess"
+    }
+  ],
+  "year": 2026
+}
