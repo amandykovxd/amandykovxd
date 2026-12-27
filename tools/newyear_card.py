@@ -273,10 +273,13 @@ def cat():
     style = (f".cat{{animation:cat {n / fps:.3f}s steps({n}) infinite}}"
              f"@keyframes cat{{from{{transform:translateX(0)}}to{{transform:translateX(-{w * n}px)}}}}")
     svg = ""
-    if "thread_x" in meta:  # an ornament hangs from the garland: carry its thread up to the wire
-        tx = x + meta["thread_x"] * scale
-        svg += (f'<rect x="{tx}" y="{garland_y(tx + scale / 2):.0f}" width="{scale}" '
-                f'height="{y - garland_y(tx + scale / 2) + 1:.0f}" fill="{meta.get("thread_color", "#8c8799")}"/>')
+    if "pivot" in meta:  # an ornament hangs from the garland: tie the top of its thread to the wire
+        px, py = meta["pivot"]  # the thread's fixed top pixel, the same in every frame
+        tx, ty = x + px * scale, y + py * scale
+        wire = round(garland_y(tx + scale / 2))
+        top, bottom = min(wire, ty), max(wire, ty) + scale
+        svg += (f'<rect x="{tx}" y="{top}" width="{scale}" height="{bottom - top}" '
+                f'fill="{meta.get("thread_color", "#8c8799")}"/>')
     svg += (f'<ellipse cx="{CAT_CX}" cy="{GROUND + 3}" rx="{w * 0.42:.0f}" ry="8" fill="#0b1226" opacity=".35"/>'
            f'<clipPath id="catclip"><rect x="{x}" y="{y}" width="{w}" height="{h}"/></clipPath>'
            f'<g clip-path="url(#catclip)"><image class="cat" x="{x}" y="{y}" width="{w * n}" height="{h}" '
