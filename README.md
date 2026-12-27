@@ -4,7 +4,7 @@
 Systems and security engineer in Astana, Kazakhstan. Applied cryptography,
 Windows internals, tamper-evident logs, detection engineering.
 
-<a href="https://t.me/Amandykovxd"><img src="https://img.shields.io/badge/Telegram-@Amandykovxd-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="https://t.me/Amandykovxd"><img src="assets/telegram.svg" alt="Telegram: @Amandykovxd" /></a>
 
 ## qoima
 
